@@ -1,0 +1,7 @@
+{
+  "name": "North Pole Command Center",
+  "description": "The ultimate animated Santa Tracker. Follow Santa's journey around the world on Christmas Eve, or count down the days with daily festive cheer.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
